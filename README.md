@@ -125,6 +125,6 @@ uvicorn main:app --reload
 ---
 
 ## 👩‍💻 Author
-**Dharshini R.**  
+**Sasirekha S**  
 AI & Data Science Student | Machine Learning Enthusiast  
 ✨ Building intelligent AI-driven customer support solutions.
