@@ -1,0 +1,8 @@
+Q: How do I return an item?
+A: Visit returns page.
+
+Q: Shipping options?
+A: Standard, Express.
+
+Q: Change shipping address?
+A: Only before shipment.
